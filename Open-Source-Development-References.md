@@ -1,0 +1,12 @@
+A list of resources for managing large open source projects that play in similarly complex spaces as ElectOS. There are useful lessons here both for what to do and not to do.
+
+- [18F](https://18f.gsa.gov)'s [technical guides and standards](https://18f.gsa.gov/guides)
+
+    18F applies modern engineering practice within the federal government. They have a lot of the same constraints that any vendor working with governments does and then some.
+
+- [OpenStack] is infrastructure with serious design and deployment constraints, which is, in it's own words:
+
+    > [open source](https://docs.openstack.org/project-team-guide/open-source.html), [openly designed](https://docs.openstack.org/project-team-guide/open-design.html), [openly developed](https://docs.openstack.org/project-team-guide/open-development.html) by an [open community](https://docs.openstack.org/project-team-guide/open-community.html)
+
+    - [Wiki](https://wiki.openstack.org/wiki/Main_Page)
+    - [Docs](https://docs.openstack.org). In particular take a look at [Software](https://www.openstack.org/software) and [Community](https://www.openstack.org/community)
