@@ -6,7 +6,7 @@ A list of resources for managing large open source projects that play in similar
 
     18F applies modern engineering practice within the federal government. They have a lot of the same constraints that any vendor working with governments does and then some.
 
-- [OpenStack] is infrastructure with serious design and deployment constraints, which is, in it's own words:
+- [OpenStack](https://www.openstack.org) is infrastructure with serious design and deployment constraints, which is, in it's own words:
 
     > [open source](https://docs.openstack.org/project-team-guide/open-source.html), [openly designed](https://docs.openstack.org/project-team-guide/open-design.html), [openly developed](https://docs.openstack.org/project-team-guide/open-development.html) by an [open community](https://docs.openstack.org/project-team-guide/open-community.html)
 
