@@ -14,3 +14,17 @@ Some examples of label sets that work.
     - Really detailed status labels.
 
 - [How we organize GitHub issues: A simple style guide for tagging](https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues)
+
+### Tools & Libraries for Label Management
+
+- [GitHub CLI](https://cli.github.com/manual) can add labels to documents.
+
+Libraries:
+
+- [`git-label-sync`](https://github.com/financial-times/github-label-sync)
+    - Actively developed.
+- [`git-label`](https://github.com/jasonbellamy/git-label).
+    - Not actively developed.
+    - Has associated CLI and label sets.
+- [`github-label-presets`](https://github.com/seantrane/github-label-presets)
+    - Label sets.
