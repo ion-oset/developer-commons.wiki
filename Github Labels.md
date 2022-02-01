@@ -1,6 +1,31 @@
-The default GitHub labels aren't sufficient.
+The default GitHub labels can work fine for small projects, but they aren't quite enough for complex workflow, because they lack context to model it.
 
-Some examples of label sets that work.
+### Best Practice
+
+- Labels should be grouped for context. Since GitHub doesn't allow explicit relationships but sorts labels by name, the best practice is to use a prefix. So a label would look like:
+
+    ```group: label```
+
+    Not all labels are naturally grouped but ones like status and priority make a lot of sense.
+
+    Colors are helpful but harder to manage.
+
+- Labels can help track workflow or status across document type: issues, PRs, discussions -- and possibly others in the future. (They don't work on Wiki pages.)
+
+- It's useful to curate label sets that can be adopted by multiple repositories in the same larger project.
+    - Labels are tedious to add to GitHub manually, but they can be added using the GitHub API. A number of libraries and tools exist to make this process simpler.
+
+### Examples of Label Groups
+
+- _Status labels_ describe the status of a task or discussion. For the most part they are mutually exclusive. A working set of statuses form a workflow diagram.
+- _Type labels_ document type. They include things like:
+    - Kind of work: `bug`, `feature`, `maintenance`, `chore`
+    - Kind of documentation: `reference`, `api`, `proposal`, `brainstorm`
+- _Action labels_ are kinds of actions needed.
+- _Priority labels_ are the level of attention that needs to be paid.
+- _Effort labels_ are an estimate of the effort a task will take.
+
+### Examples of Label Sets
 
 **TODO**: Import label sets.
 
