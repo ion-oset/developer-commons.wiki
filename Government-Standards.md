@@ -10,4 +10,6 @@ The National Institute of Standards and Technologies (NIST) publishes standards 
 
 The NIST repos include Word, PDF, and HTML versions of the standards documents, as well as sample data, UML diagrams, and schemas in XML and (as noted) JSON formats.
 
-Note that many of these repos list essential files that are too long to appear in the GitHub file listing page without being truncated. Often, this makes it difficult to tell if the file in quesiton is a ".json" or ".xml" file. To see the full file name on the GitHub listing page, just hover your mouse over the file name, and a little "tooltip" should pop up with the complete name. This feature depends on your browser, but all of the majors support it (citation needed)
+Note that many of these repos list essential files that are too long to appear in the GitHub file listing page without being truncated. Since the file extension is often truncated, it can be difficult to tell the format of a specific file. 
+
+To see the full file name, including the extension, on the GitHub listing page, just hover your mouse over the file name, and a little "tooltip" should pop up with the complete name. This feature depends on your browser, but all of the majors support it (citation needed)
