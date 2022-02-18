@@ -13,3 +13,12 @@ The NIST repos include Word, PDF, and HTML versions of the standards documents, 
 Note that many of these repos list essential files that are too long to appear in the GitHub file listing page without being truncated. Since the file extension is often truncated, it can be difficult to tell the format of a specific file. 
 
 To see the full file name, including the extension, on the GitHub listing page, just hover your mouse over the file name, and a little "tooltip" should pop up with the complete name. This feature depends on your browser, but all of the majors support it (citation needed)
+
+## Sample Data
+
+To see the application of the NIST standards, sample data is helpful. The [Jetsons** election samples](https://github.com/ion-oset/election-test-cases/tree/main/data/samples/jetsons) include NIST-compliant ballot data and cast votes, including these JSON files: 
+
+* [An Election Data file (EDF) of entire election](https://github.com/ion-oset/election-test-cases/blob/main/data/samples/jetsons/jetsons_main_edf.json)
+* [Cast Vote Records (CVRs) for all cast votes](https://github.com/ion-oset/election-test-cases/blob/main/data/samples/jetsons/jetsons_main_cvr.json)
+
+Also, see the [Jetsons Election Specification Wiki Page](https://github.com/ion-oset/election-test-cases/wiki/Jetsons-Election) and related [Notes](https://github.com/ion-oset/election-test-cases/tree/main/docs/notes).
