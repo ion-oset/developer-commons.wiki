@@ -16,9 +16,9 @@ To see the full file name, including the extension, on the GitHub listing page, 
 
 ## Sample Data
 
-To see the application of the NIST standards, sample data is helpful. The [Jetsons** election samples](https://github.com/ion-oset/election-test-cases/tree/main/data/samples/jetsons) include NIST-compliant ballot data and cast votes, including these JSON files: 
+To see the application of the NIST standards, sample data is helpful. The [Jetsons election samples](https://github.com/ion-oset/election-test-cases/tree/main/data/samples/jetsons) include NIST-compliant ballot data and cast votes, including these JSON files: 
 
-* [An Election Data file (EDF) of entire election](https://github.com/ion-oset/election-test-cases/blob/main/data/samples/jetsons/jetsons_main_edf.json)
-* [Cast Vote Records (CVRs) for all cast votes](https://github.com/ion-oset/election-test-cases/blob/main/data/samples/jetsons/jetsons_main_cvr.json)
+* [An Election Data file (EDF) for an entire election definition](https://github.com/ion-oset/election-test-cases/blob/main/data/samples/jetsons/jetsons_main_edf.json)
+* [Cast Vote Records (CVRs) for all cast votes in that election](https://github.com/ion-oset/election-test-cases/blob/main/data/samples/jetsons/jetsons_main_cvr.json)
 
-Also, see the [Jetsons Election Specification Wiki Page](https://github.com/ion-oset/election-test-cases/wiki/Jetsons-Election) and related [Notes](https://github.com/ion-oset/election-test-cases/tree/main/docs/notes).
+Also, see the [Jetsons Election Specification](https://github.com/ion-oset/election-test-cases/wiki/Jetsons-Election) wiki page, and related [Notes](https://github.com/ion-oset/election-test-cases/tree/main/docs/notes).
