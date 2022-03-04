@@ -1,10 +1,11 @@
-How to create a Python project using Poetry for package and dependency management, with GitHub version control. 
+
+How to create a Python project using [Poetry](https://python-poetry.org/) for package and dependency management, with GitHub version control.
 
 ## Install and configure Poetry
 
-Before you start using Poetry for your Python projects, install Poetry on your development workstation according to the [installation instructions for your operating system](https://python-poetry.org/docs/#installation).
+Before you start using Poetry for package and dependency management in your Python projects, first install Poetry on your development workstation according to the [installation instructions for your operating system](https://python-poetry.org/docs/#installation).
 
-Poetry will install "system wide" so you only need to install it once.
+Poetry will install "system-wide" so you only need to install it once.
 
 Once you've installed Poetry correctly, run:
 
@@ -12,21 +13,23 @@ Once you've installed Poetry correctly, run:
 poetry --version
 ```
 
+If this command returns a version number, Poetry is ready to use.
+
 **Pro Tip**: since Poetry is a command line tool, you'll also want to [install the Poetry tab completions for your specific shell](https://python-poetry.org/docs/#enable-tab-completion-for-bash-fish-or-zsh).
 
 ## Set up a new GitHub repo
 
 Now that Poetry is installed and configured on your development workstation, you can use it to manage packages and dependencies in your Python projects. 
 
-How does Poetry work if you also want to use GitHub for version control on your Python project?
+How does Poetry work if you also want to use [GitHub](https://github.com/) for version control on your Python project?
 
 Even if you're the only person working on your Python project, version control is the best way to backup and protect your code, or move your project from one computer to another. 
 
-Plus, GitHub is one of the most popular version control servers that uses the industry-standard git. 
+Plus, GitHub is one of the most popular version control systems that uses the industry-standard [git distributed version control tool](https://git-scm.com/). 
 
 If you're working on code you want to share with others, using a git server like GitHub is essential. GitHub is not only incredibly popular, it's also free for personal or open source projects (as long as they aren't too big).
 
-So, before you start writing any Python code, set up a new project repository ("repo") on GitHub -- you'll also need a GitHub account. 
+So, before you start writing any Python code, set up a new Python project repository ("repo") on GitHub. You'll also need a GitHub account to do this. 
 
 Then, clone your repo to your development workstation. If you've done this correctly, you'll have a directory on your development workstation that contains a few files, like a .gitignore, LICENSE, and a README.md file.
 
@@ -42,11 +45,11 @@ poetry self update
 
 You don't need to do this if you just installed Poetry, but it's a good habit to check for the latest version of Poetry when starting a new project.
 
-Also, if you know you're going to need to use specific packages in your new Python project, keep a list of the packages you want to add -- in your head, or, for longer lists of packages, you might want to write them down. 
+Also, if you know you're going to need to use specific packages in your new Python project, assemble a list of the packages you want to add to your project. 
 
-You can always add more packages later, but you can save a few steps if you install the packages you want when you first set up your project in Poetry. 
+You can always add more packages later, but you'll save a few steps if you install the packages you want when you first set up your project in Poetry. 
 
-Poetry can create a whole project directory structure from scratch using the `poetry new` command, but since we've already created the project directory by cloning your new GitHub repo, you'll use the `poetry init` command. Let's say you created a new repo directory called `my_poetry_repo` -- here's how to get started with Poetry:
+Poetry can create an entire project directory structure from scratch using the `poetry new` command, but since we've already created the project directory by cloning your new GitHub repo, you'll use the `poetry init` command instead. Let's say you created a new repo directory called `my_poetry_repo`. Here's how to get started with Poetry:
 
 ```bash
 cd /path/to/my_poetry_repo
@@ -64,17 +67,19 @@ Of course, you can use any code editor or IDE to edit this file.
 In addition, if you ever want to add another package to your `pyproject.toml` file, you can use the `poetry add` command, like this:
 
 ```bash
-poetry add packagename
+poetry add package_name
 ```
 
-When you've completed all your edits, push your new `pyproject.toml` file to GitHub:
+When you've completed all your edits, push your new `pyproject.toml` file to GitHub. In the root of your project directory, enter these git commands:
 
 ```bash
 git status
-git add .
+git add pyproject.toml
 git commit -m 'Autogenerated by poetry init'
 git push
 ```
+
+You can also use the built-in tools in your code editor or IDE to sync with your remote GitHub repo.
 
 ## Installing packages with Poetry
 
@@ -84,13 +89,13 @@ Once you've set up your `pyproject.toml` file the way you want it, you need to i
 poetry install
 ```
 
-This will create the virtual environment and then install all of the packages described in the `pyproject.toml` file `pyproject.toml` file. By default, Poetry creates your virtual environment outside of your project directory, which is exactly what you want if your project is under source code control. 
+This will create the virtual environment and then install all of the packages described in the `pyproject.toml` file `pyproject.toml` file. By default, Poetry creates your virtual environment outside of your project directory, which is exactly what you want if your project is under source code control. This way, the generic Python package files won't be incorporated in your unique Python code repo. Since some Python packages are quite large, this will save a considerable amount of space in your GitHub repo.
 
 You can change this and several other configuration options in the `pyproject.toml` file -- see the [Poetry Configuration Documentation](https://python-poetry.org/docs/configuration/) for details. But, as we've seen, the default settings are exactly what you want for most Python projects.
 
 Running `poetry install` for the first time will create a new `poetry.lock` file. The Poetry documentation recommends that you typically [commit your poetry.lock file to version control](https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control):
 
-> Committing this file to [version control] is important because it will cause anyone who sets up the project to use the exact same versions of the dependencies that you are using.
+> Committing this file to VC [version control] is important because it will cause anyone who sets up the project to use the exact same versions of the dependencies that you are using.
 
 Here's how to do this at the command line, from your project root directory:
 
@@ -101,19 +106,19 @@ git commit -m 'Autogenerated by poetry install'
 git push
 ```
 
-**Pro tip**: these separate git commits tell a story that's easy to follow. 
+**Pro tip**: these separate git commits tell a story that's easy for other contributors to follow. 
 
 ## Using your Poetry virtual environment
 
-At this point, you don't have any Python code in your project directory. Also, because we used `poetry init` to set up our Poetry environment, instead of `poetry new project_name` we still need to create other project directories.
+At this point, you don't have any Python code in your project directory. Also, because you used `poetry init` to set up our Poetry environment, instead of `poetry new project_name` you'll still need to create other project directories, like `tests`.
 
-Once you've created your project directories (like, say, `tests`) and added some code, you activate your poetry virtual environment with this command:
+Once you've created your project directories and added some code, activate your poetry virtual environment with this command:
 
 ```bash
 poetry shell
 ```
 
-This creates a new shell with your virtual environment fully configured. You can use it to import Python packages into your own code files.
+This creates a new shell with your virtual environment fully configured. You can now use the `import` statement to use the installed Python packages in your own code.
 
 When you're done with your Poetry environment, exit the poetry shell like this:
 
@@ -121,9 +126,8 @@ When you're done with your Poetry environment, exit the poetry shell like this:
 exit
 ```
 
-This will also return you to the shell you used to activate the poetry shell.
+This will also return you to the original shell you used to activate the poetry shell.
 
 You can also use the `poetry run` command to run a single Python script or command line tool (like, say, `black`); or activate the poetry virutal environment in your current shell with the `source` command.
 
-See [Basic usage | Documentation | Poetry - Python dependency management and packaging made easy](https://python-poetry.org/docs/basic-usage/#using-your-virtual-environment) for details on how to use these commands in your operating system environment.
-
+See the [Basic usage page in the Poetry documentation](https://python-poetry.org/docs/basic-usage/#using-your-virtual-environment) for details on how to use these additional commands in your specific operating system environment.
