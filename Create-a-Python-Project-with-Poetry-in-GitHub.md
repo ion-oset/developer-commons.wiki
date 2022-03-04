@@ -35,7 +35,7 @@ Then, clone your repo to your development workstation. If you've done this corre
 
 ## Set up Poetry in your GitHub repo directory
 
-Now that you've cloned your new GitHub repo onto your development workstation, let's install Poetry before we add any Python code or packages.
+Now that you've cloned your new GitHub repo onto your development workstation, let's configure Poetry in your new project directory before we add any Python code or packages.
 
 First, to ensure you have the latest version of Poetry, run:
 
