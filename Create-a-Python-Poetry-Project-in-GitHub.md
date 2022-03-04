@@ -2,23 +2,27 @@ How to create a Python project using Poetry for package and dependency managemen
 
 ## Install and configure Poetry
 
-Before you start using Poetry for your Python projects, complete these steps to install and configure Poetry on your development workstation.
+Before you start using Poetry for your Python projects, install Poetry on your development workstation according to the [installation instructions for your operating system](https://python-poetry.org/docs/#installation).
 
-To install Poetry on your computer, follow the [installation instructions on the Poetry website for your operating system](https://python-poetry.org/docs/#installation).
+Poetry will install "system wide" so you only need to install it once.
 
-Once you've installed Poetry correctly, you should be able to run:
+Once you've installed Poetry correctly, run:
 
 ```bash
 poetry --version
 ```
 
-**Pro Tip**: since Poetry is a command line tool, you'll probably want to [install the Poetry tab completions for your shell](https://python-poetry.org/docs/#enable-tab-completion-for-bash-fish-or-zsh).
+**Pro Tip**: since Poetry is a command line tool, you'll also want to [install the Poetry tab completions for your specific shell](https://python-poetry.org/docs/#enable-tab-completion-for-bash-fish-or-zsh).
 
 ## Set up a new GitHub repo
 
-Now that Poetry is installed and configured on your development workstation, you can use it to manage packages and depencies in your Python projects. But you'll also want to use GitHub for version control on your Python project. 
+Now that Poetry is installed and configured on your development workstation, you can use it to manage packages and dependencies in your Python projects. 
 
-Even if you're the only person working on your Python project, version control is the best way to backup and protect your code, or move your project from one computer to another. Plus, GitHub is one of the most popular version control servers that uses git. 
+How does Poetry work if you also want to use GitHub for version control on your Python project?
+
+Even if you're the only person working on your Python project, version control is the best way to backup and protect your code, or move your project from one computer to another. 
+
+Plus, GitHub is one of the most popular version control servers that uses the industry-standard git. 
 
 If you're working on code you want to share with others, using a git server like GitHub is essential. GitHub is not only incredibly popular, it's also free for personal or open source projects (as long as they aren't too big).
 
