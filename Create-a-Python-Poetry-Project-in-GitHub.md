@@ -16,7 +16,9 @@ poetry --version
 
 ## Set up a new GitHub repo
 
-Now that Poetry is installed and configured on your development workstation, you can use it to manage packages and depencies in your Python projects. But you'll also want to use GitHub for version control on your Python project. Even if you're the only person working on your Python project, version control is the best way to backup and protect your code, and GitHub is one of the most popular version control servers that uses git. 
+Now that Poetry is installed and configured on your development workstation, you can use it to manage packages and depencies in your Python projects. But you'll also want to use GitHub for version control on your Python project. 
+
+Even if you're the only person working on your Python project, version control is the best way to backup and protect your code, or move your project from one computer to another. Plus, GitHub is one of the most popular version control servers that uses git. 
 
 If you're working on code you want to share with others, using a git server like GitHub is essential. GitHub is not only incredibly popular, it's also free for personal or open source projects (as long as they aren't too big).
 
@@ -36,7 +38,9 @@ poetry self update
 
 You don't need to do this if you just installed Poetry, but it's a good habit to check for the latest version of Poetry when starting a new project.
 
-Also, if you know you're going to need specific packages in your new Python project, keep a list of the packages you want to add handy (in your head is fine, but for longer lists of packages, you might want to write them down). You can always add more packages later, but you can save a few steps if you install the packages you want when you first set up your project. 
+Also, if you know you're going to need to use specific packages in your new Python project, keep a list of the packages you want to add -- in your head, or, for longer lists of packages, you might want to write them down. 
+
+You can always add more packages later, but you can save a few steps if you install the packages you want when you first set up your project in Poetry. 
 
 Poetry can create a whole project directory structure from scratch using the `poetry new` command, but since we've already created the project directory by cloning your new GitHub repo, you'll use the `poetry init` command. Let's say you created a new repo directory called `my_poetry_repo` -- here's how to get started with Poetry:
 
