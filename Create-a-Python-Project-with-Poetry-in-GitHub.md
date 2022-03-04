@@ -89,7 +89,7 @@ Once you've set up your `pyproject.toml` file the way you want it, you need to i
 poetry install
 ```
 
-This will create the virtual environment and then install all of the packages described in the `pyproject.toml` file `pyproject.toml` file. By default, Poetry creates your virtual environment outside of your project directory, which is exactly what you want if your project is under source code control. This way, the generic Python package files won't be incorporated in your unique Python code repo. Since some Python packages are quite large, this will save a considerable amount of space in your GitHub repo.
+This will create the virtual environment and then install all of the packages described in the `pyproject.toml` file. By default, Poetry creates your virtual environment outside of your project directory, which is exactly what you want if your project is under source code control. This way, the generic Python package files won't be incorporated in your unique Python code repo. Since some Python packages are quite large, this will save a considerable amount of space in your GitHub repo.
 
 You can change this and several other configuration options in the `pyproject.toml` file -- see the [Poetry Configuration Documentation](https://python-poetry.org/docs/configuration/) for details. But, as we've seen, the default settings are exactly what you want for most Python projects.
 
