@@ -21,17 +21,15 @@ If this command returns a version number, Poetry is ready to use.
 
 Now that Poetry is installed and configured on your development workstation, you can use it to manage packages and dependencies in your Python projects. 
 
-How does Poetry work if you also want to use [GitHub](https://github.com/) for version control on your Python project?
+How does Poetry work if you also want to use [GitHub](https://github.com/) for version control with your Python project?
 
-Even if you're the only person working on your Python project, version control is the best way to backup and protect your code, or move your project from one computer to another. 
-
-Plus, GitHub is one of the most popular version control systems that uses the industry-standard [git distributed version control tool](https://git-scm.com/). 
+GitHub is one of the most popular version control systems that uses the industry-standard [git distributed version control tool](https://git-scm.com/). 
 
 If you're working on code you want to share with others, using a git server like GitHub is essential. GitHub is not only incredibly popular, it's also free for personal or open source projects (as long as they aren't too big).
 
-So, before you start writing any Python code, set up a new Python project repository ("repo") on GitHub. You'll also need a GitHub account to do this. 
+So, before you start writing any Python code, [create a new repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository) ("repo") on GitHub. You'll also need a GitHub account to do this. 
 
-Then, clone your repo to your development workstation. If you've done this correctly, you'll have a directory on your development workstation that contains a few files, like a .gitignore, LICENSE, and a README.md file.
+Then, [clone your new repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) to your development workstation. If you've done this correctly, you'll have a directory on your development workstation that contains a few files, like a .gitignore, LICENSE, and a README.md file.
 
 ## Set up Poetry in your GitHub repo directory
 
