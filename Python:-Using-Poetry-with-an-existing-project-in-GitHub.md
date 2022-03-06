@@ -1,19 +1,11 @@
 
-How to use [Poetry](https://python-poetry.org/) for package and dependency management with an existing GitHub repository.
+How to use [Poetry](https://python-poetry.org/) for package and dependency management with an existing GitHub repository. Poetry will also create and manage a virtual development environment, and help you publsh your Python package. Poetry stores all of the project information it needs in the `pyproject.toml` file, which consolidates and replaces many other Python setup and management files.  
 
-## Set up a new GitHub repo
+## Using Poetry with an existing GitHub repo
 
-Now that Poetry is installed and configured on your development workstation, you can use it to manage packages and dependencies in your Python projects. 
+Once [Poetry is installed and configured on your development workstation](https://github.com/ion-oset/developer-commons/wiki/Poetry:-Installation), you can use it to manage packages and dependencies in your Python projects. 
 
-How does Poetry work if you also want to use [GitHub](https://github.com/) for version control with your Python project?
-
-GitHub is one of the most popular version control systems that uses the industry-standard [git distributed version control tool](https://git-scm.com/). 
-
-If you're working on code you want to share with others, using a git server like GitHub is essential. GitHub is not only incredibly popular, it's also free for personal or open source projects (as long as they aren't too big).
-
-So, before you start writing any Python code, [create a new repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository) ("repo") on GitHub. You'll also need a GitHub account to do this. 
-
-Then, [clone your new repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) to your development workstation. If you've done this correctly, you'll have a directory on your development workstation that contains a few files, like a .gitignore, LICENSE, and a README.md file.
+Then, [clone the repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) you want to use with Poetry to your development workstation. 
 
 ## Set up Poetry in your GitHub repo directory
 
@@ -31,7 +23,9 @@ Also, if you know you're going to need to use specific packages in your new Pyth
 
 You can always add more packages later, but you'll save a few steps if you install the packages you want when you first set up your project in Poetry. 
 
-Poetry can create an entire project directory structure from scratch using the `poetry new` command, but since we've already created the project directory by cloning your new GitHub repo, you'll use the `poetry init` command instead. Let's say you created a new repo directory called `my_poetry_repo`. Here's how to get started with Poetry:
+Poetry can create an entire project directory structure from scratch using the `poetry new` command, but since you've already created the project directory by cloning your new GitHub repo, you'll use the `poetry init` command instead. Let's say you created a new repo directory called `my_poetry_repo`. 
+
+Here's how to get started with Poetry:
 
 ```bash
 cd /path/to/my_poetry_repo
