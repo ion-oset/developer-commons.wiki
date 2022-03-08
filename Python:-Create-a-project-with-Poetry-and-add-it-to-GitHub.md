@@ -140,4 +140,14 @@ Now that you've created and configured your new repo on GitHub, you can use othe
 
 ## Update your Poetry project with packages
 
-Now that you've created a new Python project with Poetry and added it to GitHub, you'll want to use Poetry to manage your project's package dependencies and the virtual development environment.
+Now that you've created a new Python project with Poetry and added it to GitHub, you can also use Poetry to manage your project's package dependencies and the virtual development environment.
+
+Once your project is set up with Poetry, it's easy to add additional packages. To add the `pillow` graphics manipulation package, for example, enter:
+
+```
+poetry add pillow 
+```
+
+This will update the `pyproject.toml` file, and create a virtual environment, if required. In addition, the `poetry add` command will install any packages specified, and any dependencies.
+
+If you have a situation where you depend on a specific version of a package to add another, `poetry add` will display a message telling you which version number you need to resolve the dependency issue. Simply edit the `pyproject.toml` file with the correct version number and run the `poetry add` command again.
