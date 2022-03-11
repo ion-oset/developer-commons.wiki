@@ -12,7 +12,9 @@ The NIST repos include Word, PDF, and HTML versions of the standards documents, 
 
 Note that many of these repos list essential files that are too long to appear in the GitHub file listing page without being truncated. Since the file extension is often truncated, it can be difficult to tell the format of a specific file. 
 
-To see the full file name, including the extension, on the GitHub listing page, just hover your mouse over the file name, and a little "tooltip" should pop up with the complete name. This feature depends on your browser, but all of the majors support it (citation needed)
+To see the full file name, including the extension, on the GitHub listing page, just hover your mouse over the file name, and a little "tooltip" should pop up with the complete name. This feature depends on your browser, but all of the majors support it (citation needed).
+
+Also, NIST published a discussion of the Common Data Format (CDF) concept as it applies to elections in November 2021: [An Introduction to the Common Data Format Project | NIST](https://www.nist.gov/itl/voting/introduction-common-data-format-project-0)
 
 ## Sample Data
 
