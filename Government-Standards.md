@@ -14,7 +14,7 @@ Note that many of these repos list essential files that are too long to appear i
 
 To see the full file name, including the extension, on the GitHub listing page, just hover your mouse over the file name, and a little "tooltip" should pop up with the complete name. This feature depends on your browser, but all of the majors support it (citation needed).
 
-Also, NIST published a discussion of the Common Data Format (CDF) concept as it applies to elections in November 2021: [An Introduction to the Common Data Format Project | NIST](https://www.nist.gov/itl/voting/introduction-common-data-format-project-0). This is an updated version of a document published originally in August 2020, also named [An Introduction to the Common Data Format Project | NIST](https://www.nist.gov/itl/voting/introduction-common-data-format-project)
+Also, NIST published a discussion of the Common Data Format (CDF) concept as it applies to elections in November 2021: [An Introduction to the Common Data Format Project | NIST](https://www.nist.gov/itl/voting/introduction-common-data-format-project-0). This is an updated version of a document published originally in August 2020, also named [An Introduction to the Common Data Format Project | NIST (first version)](https://www.nist.gov/itl/voting/introduction-common-data-format-project)
 
 ## Sample Data
 
