@@ -2,6 +2,8 @@ A list of resources for managing large open source projects that play in similar
 
 ### Open Development
 
+#### Guides & Standards
+
 - [18F](https://18f.gsa.gov)'s [technical guides and standards](https://18f.gsa.gov/guides)
 
     18F applies modern engineering practice within the federal government. They have a lot of the same constraints that any vendor working with governments does and then some.
@@ -12,6 +14,8 @@ A list of resources for managing large open source projects that play in similar
 
     - [Wiki](https://wiki.openstack.org/wiki/Main_Page)
     - [Docs](https://docs.openstack.org). In particular take a look at [Software](https://www.openstack.org/software) and [Community](https://www.openstack.org/community)
+
+#### Books
 
 ### Proposal Process
 
