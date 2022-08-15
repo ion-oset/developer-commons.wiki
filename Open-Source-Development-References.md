@@ -17,6 +17,8 @@ A list of resources for managing large open source projects that play in similar
 
 #### Books
 
+- [Program Management for Open Source Projects](https://pragprog.com/titles/bcosp/program-management-for-open-source-projects/), (Ben Cotton, July 2022)
+
 ### Proposal Process
 
 Original RFCs:
