@@ -1,14 +1,15 @@
-A list of resources for managing large open source projects that play in similarly complex spaces as ElectOS. There are useful lessons here both for what to do and not to do.
-
 ### Open Development
+There are many successful strategies for developing software; our intent is not to rank them, but to nurture a collaborative environment for building ElectOS software.  Establishing such an environment means establishing a collection of common practices that are straightforward, generally familiar, and easy to adopt.  
+
+Here are some resources for managing large open source projects that play in similarly complex spaces as ElectOS. There are useful lessons here both for what to do and not to do.
+
 
 #### Guides & Standards
 
-- [18F](https://18f.gsa.gov)'s [technical guides and standards](https://18f.gsa.gov/guides)
+- [18F's technical guides and standards](https://18f.gsa.gov/guides)
+  [18F](https://18f.gsa.gov/) is a technology and design consultancy within the US government.  Their [Guides](https://18f.gsa.gov/guides/) include numerous methods and best practices.
 
-    18F applies modern engineering practice within the federal government. They have a lot of the same constraints that any vendor working with governments does and then some.
-
-- [OpenStack](https://www.openstack.org) is infrastructure with serious design and deployment constraints, which is, in it's own words:
+- [OpenStack](https://www.openstack.org) is infrastructure with serious design and deployment constraints, which is, in its own words:
 
     > [open source](https://docs.openstack.org/project-team-guide/open-source.html), [openly designed](https://docs.openstack.org/project-team-guide/open-design.html), [openly developed](https://docs.openstack.org/project-team-guide/open-development.html) by an [open community](https://docs.openstack.org/project-team-guide/open-community.html)
 
