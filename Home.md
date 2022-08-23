@@ -1,6 +1,6 @@
 This wiki is for discussion of development and engineering issues.
 
-What's here is, by definition, a work in progress. This doesn't mean it's can't be detailed or structured, just that there's no consensus implied about it.
+What's here is, by definition, a work in progress. This doesn't mean it is not detailed or structured, just that there's no consensus implied about it.
 
 ### Conventions
 
