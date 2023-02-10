@@ -11,6 +11,8 @@ Then, [clone the repo](https://docs.github.com/en/repositories/creating-and-mana
 
 Now that you've cloned your new GitHub repo onto your development workstation, let's configure Poetry in your new project directory before we add any Python code or packages.
 
+### Getting started with Poetry
+
 First, to ensure you have the latest version of Poetry, run:
 
 ```bash
@@ -25,14 +27,31 @@ You can always add more packages later, but you'll save a few steps if you insta
 
 Poetry can create an entire project directory structure from scratch using the `poetry new` command, but since you've already created the project directory by cloning your new GitHub repo, you'll use the `poetry init` command instead. Let's say you created a new repo directory called `my_poetry_repo`. 
 
-Here's how to get started with Poetry:
+### Create the pyproject.toml file
+
+Poetry uses the standard `pyproject.toml` file to store all the information it needs about your project. Python will automatically generate a `pyproject.toml` file for you, and you can configure it using the interactive prompts Poetry provides.
+
+Here's how to create your pyproject.toml file with Poetry:
 
 ```bash
 cd /path/to/my_poetry_repo
 poetry init
 ```
 
-This will launch an interactive Q&A where the answers you provide are used to create your project's `pyproject.toml` file. You can specify project packages and development packages (like flake8) during the Q&A. Don't worry about getting everything right, because you can always edit the `pyproject.toml` file by hand later on:
+This will launch an interactive Q&A where the answers you provide are used to create your project's `pyproject.toml` file. You can specify project packages and development packages (like flake8) during the Q&A.
+
+The project packages you'll want to install depend on the requirements of your specific project. There are several development packages that we like to use in almost all of our Python projects.
+
+Here's a list of development packages we find especially useful:
+
+* black: Python code formatter
+* isort: Sort import statements automatically
+* flake8: Python style guide enforcement
+* mypy: optional Python variable type system
+* pytest: automated testing
+* pytest-cov: code coverage reports for pytest
+
+Don't worry about getting everything right, because you can always edit the `pyproject.toml` file by hand later on:
 
 ```bash
 vim pyproject.toml
@@ -59,7 +78,7 @@ You can also use the built-in tools in your code editor or IDE to sync with your
 
 ## Installing packages with Poetry
 
-Once you've set up your `pyproject.toml` file the way you want it, you need to install all the packages it specifies. In the root of your project directory, run:
+Once you've set up your `pyproject.toml` file the way you like it, you'll to install all the packages it specifies. In the root of your project directory, run:
 
 ```bash
 poetry install
