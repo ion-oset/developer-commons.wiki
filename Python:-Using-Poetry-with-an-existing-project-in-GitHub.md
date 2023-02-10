@@ -3,7 +3,7 @@ How to use [Poetry](https://python-poetry.org/) for package and dependency manag
 
 ## Using Poetry with an existing GitHub repo
 
-Once [Poetry is installed and configured on your development workstation](https://github.com/ion-oset/developer-commons/wiki/Poetry:-Installation), you can use it to manage packages and dependencies in your Python projects. 
+Once [Poetry is installed and configured on your development workstation](https://github.com/ion-oset/developer-commons/wiki/Python:-Poetry---Installation), you can use it to manage packages and dependencies in your Python projects. 
 
 Then, [clone the repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) you want to use with Poetry to your development workstation. 
 
