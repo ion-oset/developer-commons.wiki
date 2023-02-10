@@ -1,4 +1,10 @@
-To use Poetry for package and dependency management in your Python projects, first install Poetry on your development workstation according to the [installation instructions for your operating system](https://python-poetry.org/docs/#installation).
+To use Poetry for package and dependency management in your Python projects, first install Poetry on your development workstation. As of February 2023, the installation command to install poetry on Mac, Unix, or Windows (WSL) is:
+
+```
+curl -sSL https://install.python-poetry.org | python3 -
+```
+
+For additional details, or other platforms, see the [installation instructions on the Poetry site](https://python-poetry.org/docs/#installation).
 
 Poetry will install "system-wide" so you only need to install it once.
 
