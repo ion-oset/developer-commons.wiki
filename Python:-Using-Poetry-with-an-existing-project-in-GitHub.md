@@ -29,9 +29,9 @@ Poetry can create an entire project directory structure from scratch using the `
 
 ### Create the pyproject.toml file
 
-Poetry uses the standard `pyproject.toml` file to store all the information it needs about your project. Python will automatically generate a `pyproject.toml` file for you, and you can configure it using the interactive prompts Poetry provides.
+Poetry uses the standard `pyproject.toml` file, first described in [[PEP 518 – Specifying Minimum Build System Requirements for Python Projects](https://peps.python.org/pep-0518/)](https://peps.python.org/pep-0518/), to store all the information it needs about your project. 
 
-Here's how to create your pyproject.toml file with Poetry:
+Python will automatically generate a `pyproject.toml` file for you, and you can configure it using the interactive prompts Poetry provides. Here's how to create your pyproject.toml file with Poetry:
 
 ```bash
 cd /path/to/my_poetry_repo
