@@ -42,12 +42,13 @@ This will launch an interactive Q&A where the answers you provide are used to cr
 
 The project packages you'll want to install depend on the requirements of your specific project. There are several development packages that we like to use in almost all of our Python projects.
 
-Here's a list of development packages we find especially useful:
+Here's a list of development packages we find especially useful (in alphabetical order):
 
 * black: Python code formatter
-* isort: Sort import statements automatically
 * flake8: Python style guide enforcement
+* isort: Sort import statements automatically
 * mypy: optional Python variable type system
+* pylint: linter for Python
 * pytest: automated testing
 * pytest-cov: code coverage reports for pytest
 
